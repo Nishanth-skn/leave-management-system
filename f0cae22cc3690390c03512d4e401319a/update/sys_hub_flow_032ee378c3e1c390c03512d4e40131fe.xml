@@ -1,0 +1,1054 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,timeFromCreateToActivate=3062000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>leave_approval_process</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Leave Management System Record","reference":"x_1878868_leave_0_leave_management_system","reference_display":"Leave Management System","type":"reference","base_type":"reference","usedInstances":{"772ab281-43d2-4826-a948-9884d4dc44f9":["record"],"f67a8091-4b48-4b81-8bb3-6354aa18ff1e":["record"],"0811d1a9-d05f-420c-8a27-0f986a6de317":["record"]},"attributes":{}},{"name":"Created_1.current.employee.manager","label":"Trigger - Record Created➛Leave Management System Record➛employee➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"772ab281-43d2-4826-a948-9884d4dc44f9":["approval_conditions"]}},{"name":"772ab281-43d2-4826-a948-9884d4dc44f9.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"771f0a30-c6ac-40dc-9cd2-edafbc0ff8f0":["condition"],"d38ed214-b11e-4233-adea-9541c4294c6b":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>47d9ffb0c365c390c03512d4e40131be</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Leave Approval process</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>e3d933f0c365c390c03512d4e401315e</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:02:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>032ee378c3e1c390c03512d4e40131fe</sys_id>
+        <sys_mod_count>23</sys_mod_count>
+        <sys_name>Leave Approval process</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Leave Management System" source="x_1878868_leave_0">f0cae22cc3690390c03512d4e401319a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name>sys_hub_flow_032ee378c3e1c390c03512d4e40131fe</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:37</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>40e973f0c365c390c03512d4e401311a</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=032ee378c3e1c390c03512d4e40131fe"/>
+    <sys_variable_value action="delete_multiple" query="document_key=032ee378c3e1c390c03512d4e40131fe"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1878868_leave_0_leave_management_system">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e3d933f0c365c390c03512d4e401315e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:37</sys_updated_on>
+        <table>x_1878868_leave_0_leave_management_system</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>032ee378c3e1c390c03512d4e40131fe</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:37</sys_created_on>
+        <sys_id>2fd933f0c365c390c03512d4e401315f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:37</sys_updated_on>
+        <trigger display_value="">e3d933f0c365c390c03512d4e401315e</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=032ee378c3e1c390c03512d4e40131fe^sys_idNOT IN2fd933f0c365c390c03512d4e401315f"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=032ee378c3e1c390c03512d4e40131fe"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=032ee378c3e1c390c03512d4e40131fe^sys_idNOT IN5b2e2778c3e1c390c03512d4e4013102"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>032ee378c3e1c390c03512d4e40131fe</id>
+        <name>Leave Approval process</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:02:32</sys_created_on>
+        <sys_id>5b2e2778c3e1c390c03512d4e4013102</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:02:32</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=5b2e2778c3e1c390c03512d4e4013102"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=032ee378c3e1c390c03512d4e40131fe^sys_idNOT IN028faf3cc3e1c390c03512d4e401317d,e28fef3cc3e1c390c03512d4e401311e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</model>
+        <model_id>032ee378c3e1c390c03512d4e40131fe</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_032ee378c3e1c390c03512d4e40131fe</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:08:27</sys_created_on>
+        <sys_id>028faf3cc3e1c390c03512d4e401317d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=028faf3cc3e1c390c03512d4e401317d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</model>
+        <model_id>032ee378c3e1c390c03512d4e40131fe</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_032ee378c3e1c390c03512d4e40131fe</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:08:29</sys_created_on>
+        <sys_id>e28fef3cc3e1c390c03512d4e401311e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e28fef3cc3e1c390c03512d4e401311e"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=032ee378c3e1c390c03512d4e40131fe"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=032ee378c3e1c390c03512d4e40131fe"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=032ee378c3e1c390c03512d4e40131fe^sys_idNOT INa1af677cc3e1c390c03512d4e4013101"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:08:58</sys_created_on>
+        <sys_id>a1af677cc3e1c390c03512d4e4013101</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:33</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY2W7jNhT9FUFPLeABtHjN29TJoAEyCWp72ocgFSjp0hZKUx6JUuIZ5N97qcWWtXiJ7YzzYkMkRZ57eO65pB5/qozYwNQrdUJsBmpL9biAgBM2WS4Am4VstjiZy7454S4RfrBUr0QQQUulgT+fwHzBiMDBlLAQG/3AhUC90ltqTFgE42V46+JM+H4yTTanmnXj84ul93v9frdvMSAxWFr2j8uRKcyBCytchgLm+I7rhbja8u/s1Ts5UPm6GqiM84HOzGNuAFy9enxqqQsS4NpC4vpZ6hIYqLXBgnKfhutJ2A51yMAAzTF10zA0zei3dbtr2rrhmgQ0DceVKSyFKWqYXHMELwK4C+6KvgrJARD3gbPlasQM9ygldE5eQu8Hzt7X5DgKGJUDad/q0co4S5udme858LAQns/TlhRn2umzaM7vU/ySbaAkYiJnG1uiEOeDhYQsQWSI6HjmP4/yBb94PIku62S+Q9jqiQgReHYkIJRbQT2Gm2Kl3IR+FCToRzfDh9G19c/nyfDPm5E1uhlPRrfDyc21+prEZX2P5IwpwgyLlYbzupLIFw+Y3EAezW1E01JDJ/AW4rMjvDgX62trnQBDn7tewkolCZy8K9xMgjz6bVmgaY154BRWzHPh35u/qipPG9+m6GERe6LobpcQF0iDom1aUHSRkxrQooaeYtzbtJ217CPutqb9InlnLvdWdc99F9j1ejoVO6dT1LvHF5GQbD0TLkJL+BZxXavAoxyKmHbJPY3tdae2g4jjC9ZqP6oKT2hb8XfnhQj3EfNzDN+jlPRPaFY0pypZAYfTu2yFUcQVH/cRfxQnCgLpxbkB0ts52nMaAE7IwBEFTdBvYfHpqxeGHp8WgmjCkDBUgbBaHaWm5AGnUMIjsTydMvmrWxKXuC2ZwNsdIN/bJPt1nVIbqKH1ZO7rmmlTXetpHUJdU9Mco5D9VYiN2EVJRmdxgcM8IEwEzPbQZ5n4DLxWzKC9xBVvKjMnQQons5rhaaDpJ4JmSGglyzQP8syVWNPm603NbgvtxCcJ4sYE33D3tc49XZMy/xnt+njHtInz3zTwI+6WPUsuoXhcWY9Qfsvo/P187kn9ALbj2RxxSb653pRc1oQvz+aYJtXtAbRBQ6M00SPtzmBgO8SgtNftgaGXHHMNrhbxh3DKHZKM6zTd5Jq1corrVHiAXx4BsOKdBwM83jUzudZ6Ztr3MdzxeQbcQqiBxaT/VUxyyjwX8r7TekBl6Xid9afygbssKLk67Q+cjt7rOT28MaEL0DbYRG8bHTLodc1+p+QCFXjboIsatt7lHhUuwwRIg0N8S7su65PBOaUcghCycB1d7Tkej5MpSLpmocTKXVIS3/ED5d7nn27X45QxYOVM7tZnKvv7gJLbrrwrKtsXs8oxBJH8ge0bSOThtoGzi7vdlRQVb8Z6ptsdtPudATXrXYoO6lxqDbEZ/MWfWvbMqrgxP+uOL/tmRVybXI3njTcIuySe4kFky0npVKToJyfFOB8p5tGnszxDG6+0bwH7gapgcjQ5YSmUEMDyadHhr30FOxRcU/Gokn0XBVexl4qYATLM8FSO6ysSzLHWvqXyVJGt9P1LcaW3gEpBxGYlO7BdXq0r6eY97ubg9kinYzacygflu3kdzB1RXHzlOziT4rrE3Fr+Dpu3PGdtASwIeVMne5a2k0ZdX9+Oi7q2wu2K+vjate3LQg2KC61KT/8Dp9fEDJkgAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=032ee378c3e1c390c03512d4e40131fe^sys_idNOT IN0affe37cc3e1c390c03512d4e401315c,294433f4c325c390c03512d4e4013132,b0793f74c325c390c03512d4e40131e8"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:10:21</sys_created_on>
+        <sys_id>0affe37cc3e1c390c03512d4e401315c</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>Test_employee</sys_updated_by>
+        <sys_updated_on>2026-06-16 06:37:04</sys_updated_on>
+        <ui_id>772ab281-43d2-4826-a948-9884d4dc44f9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YW2/aMBT+K8jPlDkEQuCtKqq0aRepdHspVWScE/DkXBYnXRniv+8kdi6DlsHEHrruBeRzcb5z8n2+5G5DhE8mZOQGfRiP+3RhUWpT6g45dW1Y2CNnZDNOSZdELASMTIHHqY/jBybzwrDZXKXAMvA9q8fzNIUo227R7wuVSLb+YsLQwldC+ugnk7v7LklYijNmkJLJZsd1LCTJFiAx9KbCtIsxWyfF2I95HiIuT1TG9yZzajydt1P0YFIBh3YJPGYQ+YA4AiYVdEnIIp9lcbomkyzN0YA1+58iua4jViLKdJ0he1TiBz7Y7hdxAWBh3PSgHnqmP9ocTFnGZjgzz/K0blcsOCjdEh8Clsvsqm3TAZ+STMSRTsnYQlbZsczD6KNuCKknaL2OXCEISIo6C+S6rGC2ir/fVCCvRVR2xJQoY85kPWJZlopFnhVwNgQklC0OWZKIaOklafwgymSEEvaWEge9QMbf8ZlKLKMe4wXuHnaV9a7RPi3NX1gqiiI+4DSYvO0StVZXkinVlII99L7lBRJdmCnBK7ugW1Dk8VQk2SU+5QEM5m3X0H3BD3KLN1TS0zVsf/Qsd+S6jutJYA/gUfOP/GBL3QEEnEG4r4D3RWDnQx3YmVWBpwnjCPCVMG4N+p1ijCzKoVf6flVFmdb5qB1GFNZhURhLowpNpydE4dIXJApT1otXxe8EAQPHHuLPKLCp1beoC47r8jFl3HWc4cBuOIQIsAYmPXzVCudupHGGNf8IGBW1Lw2Ozk2F41mAhu4KX0y03KH6rDIamvdPpPnzi7/lvCai5+J2p8vastfnv6OI4nGfI/Eth7cFj5z+whlT17/wA7q4GLj28IJxoBfgWEMY+g4fWvZfUBG1Dq3MvvsESQMBsn2aqhz7Ymp5ThPVEaj2RHVtYD0H10iqHD61g5T5OzvI+aTlUvqStPWaTlb8INmgtZF8jfM0OqAAbyVUyYxnldCKOE0RR4CsFPFOo9wVxC74P9GD/V8P/74eBsODVGsdzmtW8zjyRYFYtVShV2ZQl9H6890TV+4ehImM1wA9fRNJt9v7feX84SynqeuIkuuLey5B/a4FRlvNuc4ktfXVnAaN02hscK6r/AuT2Gu5t/CDXAvGDbf8HBuEbG9/uZoTDXtOJnMSxRHMSXdOiiivIFdpxggEVztK22arx3nKTLrVGja5PlurMlLxFfjIzNL6i8UrpWDs5/hsdkRHKvVNc+hMdUv2m1Rdmiqcuitib2ebmYBypje3or3DDc+2ww3+i+8cVySvvkTg9oVr3xkVef8TnuUuy0sWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0affe37cc3e1c390c03512d4e401315c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>771f0a30-c6ac-40dc-9cd2-edafbc0ff8f0</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:29:11</sys_created_on>
+        <sys_id>294433f4c325c390c03512d4e4013132</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>Test_employee</sys_updated_by>
+        <sys_updated_on>2026-06-16 06:37:04</sys_updated_on>
+        <ui_id>f67a8091-4b48-4b81-8bb3-6354aa18ff1e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWviQBT9KzLPQRJj3dS3oggLtoW69KVbwjVz1YHJx85MrK743/dOMomi3a6Fvsj6InM/JucczzEvOyY4G7I+cj+4DQZJGIRhz/d7UT+YD8J50OMhIAbMYxmkSJMKk1xxOq9Blraw240UgkEeB92kVAozs99TnwtdSNg+uzGqJCshOfXZ8OXVYwUoutGgYsPdSetSSBLmKGn0qcF0itFsC3vmeVKmhCsWTXHqNseu0/k+pg4tWTiB7zHcGMw4EpAFSI0eSyHjYHK1ZUOjSioQaf6YyW07sRKZqYmmsNHiNz2579u5BRKzxInQHmMnUF1ejMHAjG5OTKlavXKRoK414biAUprRca0eeCyMyLN6xcBcNtu5LNPsoVaEtRcc/R6lJhBYWJ4WeU1rMVvlb08NyInIKkkcRZknINsTGKPEvDQWzo6hxErjFIpCZMu4UPlaVMsEJe0uJR26C5m/0TO1WGZdSCzuLqkK3QnVx1X5GZSwJO7pGlree0xv9UiC1gcqpGH8q7RIamKOQlypUEkQV06wy4kShbmjR63RAd97zvTzm48cltweDHV058H4mziIvkXRIIolwhpj332TU2BZa0HQDabnYZjawc59O9iZNYOfy8gFDJqM/Kic8T4jF5Oz2vR4t/NQN1xIbr4sJNE1hcTRuPqU/Csbfu/Df98jJ1Vx0Ee50AZMqX+Wvh9ygkcEkZ9H4C9Tn/P/BSgb/08ESq7fgd2YH1OCZzCuaZwEwDU7z67Zvim+LAXBwK8+V5SF/+aF8foHQpFIuScJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=294433f4c325c390c03512d4e4013132"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>d38ed214-b11e-4233-adea-9541c4294c6b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:51:47</sys_created_on>
+        <sys_id>b0793f74c325c390c03512d4e40131e8</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>Test_employee</sys_updated_by>
+        <sys_updated_on>2026-06-16 06:37:04</sys_updated_on>
+        <ui_id>0811d1a9-d05f-420c-8a27-0f986a6de317</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPKEpIyyhvEwhpEm2lMvHSVdGNfQFPzsdsh8IQ/303iRMQdB2V+oLGC/L9cM45nEOed0wKNmQ3KPzgLujzMAjDnu/3BjdB3A/joCdCQAxYl6WQIE1q5JkWdF6DKsrCbjfSCBZFFHi80BpTu99TX0iTK9jO3RhV+EoqQX02fH7pshw03WhRs+HupHUpJAUxKhp9ajCdYrTbvDyLjBcJ4YpkU5y6zbHrdL6NqUNLJZzA7zLcWEwFEpAFKINdlkAqwGZ6y4ZWF1Qg0uIxVdt2YiVTWxNNYGPkb3ryjV/OLZCYcSdCe4ycQHV5MQYLM7qZ20K3emWSo6k1EbiAQtnRca0eeMytzNJ6xUKsmu1MFUn6UCvC2guOfo/CEAjMS54l8prWYrbKXp8akBOZVpI4iirjoNoTWKtlXNgSzo6hwkrjBPJcpsso19laVssEJfGWig7eQmWv9Ewjl6kHvMTtkargTag+rspz0LIkcU/X0PK+y8zWjBQYc6BCGka/ihJJTcxRiCoVKgmiygnlMtcyt1/pUWt0wPddZ/r49j2H8buDoY7uPBh/EwWDL4NBfxAphDVGvvsmp8Cy1oKgW0zOwzAtBzv37WBn1gx+LCMXMGgy8r1yxtuMXEzOatPj3c5D3XAhuf20kAyuKSSOxtWn5F/Z8Hvv/vseOamKgznKhbFgC/Oj8P2Q7PoTOb0bziPwl6mP+f8ClI3/JxKVMG/AbsyPCcGzGNU0TgLgmp25a7Zvik9LQdD3q88VZeG/eWG8/AFyv/gbJwkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b0793f74c325c390c03512d4e40131e8"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=032ee378c3e1c390c03512d4e40131fe"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=032ee378c3e1c390c03512d4e40131fe^sys_idNOT IN0ee4b738c325c390c03512d4e401315b,5bf4f738c325c390c03512d4e401310c,8eb37f74c325c390c03512d4e401310e,9ab9bbb0c365c390c03512d4e4013103"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">62d9ffb0c365c390c03512d4e401314b</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>771f0a30-c6ac-40dc-9cd2-edafbc0ff8f0</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:31:56</sys_created_on>
+        <sys_id>0ee4b738c325c390c03512d4e401315b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:33</sys_updated_on>
+        <ui_id>3bcca85e-0335-40f3-a289-ea2ece2d9504</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a6d9ffb0c365c390c03512d4e401314e</block>
+        <comment/>
+        <connected_to>771f0a30-c6ac-40dc-9cd2-edafbc0ff8f0</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:32:18</sys_created_on>
+        <sys_id>5bf4f738c325c390c03512d4e401310c</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:33</sys_updated_on>
+        <ui_id>d38ed214-b11e-4233-adea-9541c4294c6b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW8TMRD9K8jnzWq/mm5yq0CVkKAVbdULlNWs7U0MXnuxvUlDlP/e8X6kEaQiAglx4LZ+45l5bzxPuyW6dU3r7J2+sFYsFJl/fAiIUB7D7y0RjMxJFUEVz2hM02SaJlGU5FlcTtMyTlgKHBISEAU1x5tUKyac0KrogICsQLY+cMO/cOo4Q4gJ20jY3P8coUshmeEDiwYM1nDckPn2h5DbNLyQUHKJBW6dEWqB6adyHRNfj2RfveuQl1X4fojbsZM2zNOKo4DwR8cVQ/rzCqTlAalBMXDabPaI4cCulXwGlkI5LEf85UcrvmPt5OzMX6w4aqS8D+6PxTCyHqZLLSi/bjzBHnFQyiGHatnW6qrX4YfNK2ilG4eNSGuxHm88ac9ioFTdLvX6Zmx4KVQncAhKTUHuT+BwDGXruPUPwyWvsVBRQ9PgcIrG6JXokpFLHS4kHsJK6jU29RsWAvXEQ5wRhJeIv+ngezDCq3iPZTC5p1mCFbTothHLOYMSdt1Yim+tJ9QLHKQU/TTwgqVGNO4C+6z4wHoXnLbK8ZElONji7fb8PIEyyeNJlrJkkuXJdAKzLJ/M8jxjGaNZVs1C1IBTAFlYB47vdp/aKEpxe/tF/3z14Y/qUMAXkvKYl/45fn/B0fExRx9/xhdsnPzCxn7xTnRxFEX/bXxoY2GL3o6Dtq75b7v4wVux72D7vWGcCotE7jz2dvxv+cAGF0DQQ2itzVcv4RnbPQGpIsBgAQcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">aad9ffb0c365c390c03512d4e4013146</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:26:45</sys_created_on>
+        <sys_id>8eb37f74c325c390c03512d4e401310e</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:33</sys_updated_on>
+        <ui_id>771f0a30-c6ac-40dc-9cd2-edafbc0ff8f0</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWdDLjuxb0CJAgLYBmiCXNhBWJGUToUiVpOy4hv+9Sz1so3FQo8ixN2nI3Z0ZzUI7olvXtM4+6GtrxVKRxfengAjlMXzeEcHIglQRVPGcxjRNZmkSRUmexeUsLeOEpcAhJQFRUHO8SbViwgmtig4IyBpk6w/wkQnbSNg+HhG6EpIZPkxtwGCN44Ysdn8cuW3DCwkll1h474xQSyy/lNtY+HEk9+Fzh7zN2s9D3I6TtGGeVhwFhL84rhjH0RVIywNSg2LgtNkeEMOB3Sl5BFZCuV5xDS9W/MLeyXTqL1YcNdLBjsNrMVg1uqQF5XeNJ9gjDko5WqhlW6uvvQ5vMq+gle7E5NZiP9540p7FQKm6X+nNt3HgjVCdwOFQagry8AYObShbx63/MFzyGhsVNTQNmlM0Rq9FV4xc6nAp8SWspN7gUJ+oEKgnHqJHEN4g/qmDH8EIr+ILtsHinmYJVtCiSx+2cwYl7Dtbip+tJ9QLHKQUvRt4wVIjGneNc9Z8YL0PhujOYVpN42h6Ph7Z7EwITlK7211dJVAmeTzJUpZMsjyZTWCe5ZN5nmcsYzTLqnmIGtAFkIV14Ph+/6ONopT1KCblVfTfq+177M8FBr3an/OmvbE0yV+Wxn/mC3cmiqL/S3O6NMIWffgHbd3wf96ZJx/8foLtc8M4FRaJPHjsdvwr+IMtBkDQU2ijzbOXcMT2vwGB7F1QXwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e6d9ffb0c365c390c03512d4e4013151</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>d38ed214-b11e-4233-adea-9541c4294c6b</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:52:58</sys_created_on>
+        <sys_id>9ab9bbb0c365c390c03512d4e4013103</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:33</sys_updated_on>
+        <ui_id>60eb9df4-9d3f-432f-9790-5ef9bb6d08f4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=032ee378c3e1c390c03512d4e40131fe"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=032ee378c3e1c390c03512d4e40131fe"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_032ee378c3e1c390c03512d4e40131fe</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:08:29</sys_created_on>
+        <sys_id>2a8fef3cc3e1c390c03512d4e4013125</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Leave Management System" source="x_1878868_leave_0">f0cae22cc3690390c03512d4e401319a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:08:29</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_032ee378c3e1c390c03512d4e40131fe</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:08:29</sys_created_on>
+        <sys_id>de8faf3cc3e1c390c03512d4e40131ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Leave Management System" source="x_1878868_leave_0">f0cae22cc3690390c03512d4e401319a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:08:29</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_032ee378c3e1c390c03512d4e40131fe"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_032ee378c3e1c390c03512d4e40131fe"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>leave_approval_process</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Leave Management System Record","reference":"x_1878868_leave_0_leave_management_system","reference_display":"Leave Management System","type":"reference","base_type":"reference","usedInstances":{"772ab281-43d2-4826-a948-9884d4dc44f9":["record"],"f67a8091-4b48-4b81-8bb3-6354aa18ff1e":["record"],"0811d1a9-d05f-420c-8a27-0f986a6de317":["record"]},"attributes":{}},{"name":"Created_1.current.employee.manager","label":"Trigger - Record Created➛Leave Management System Record➛employee➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"772ab281-43d2-4826-a948-9884d4dc44f9":["approval_conditions"]}},{"name":"772ab281-43d2-4826-a948-9884d4dc44f9.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"771f0a30-c6ac-40dc-9cd2-edafbc0ff8f0":["condition"],"d38ed214-b11e-4233-adea-9541c4294c6b":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Leave Approval process</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Leave Approval process">032ee378c3e1c390c03512d4e40131fe</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>47d9ffb0c365c390c03512d4e40131be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:34</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=47d9ffb0c365c390c03512d4e40131be"/>
+    <sys_variable_value action="delete_multiple" query="document_key=47d9ffb0c365c390c03512d4e40131be"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=47d9ffb0c365c390c03512d4e40131be"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=47d9ffb0c365c390c03512d4e40131be^sys_idNOT IN47d9ffb0c365c390c03512d4e40131c0"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>47d9ffb0c365c390c03512d4e40131be</id>
+        <name>Leave Approval process</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:34</sys_created_on>
+        <sys_id>47d9ffb0c365c390c03512d4e40131c0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:34</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=47d9ffb0c365c390c03512d4e40131c0"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=47d9ffb0c365c390c03512d4e40131be^sys_idNOT IN87d9ffb0c365c390c03512d4e40131fb,cfd9ffb0c365c390c03512d4e40131c1"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Leave Approval process">47d9ffb0c365c390c03512d4e40131be</model>
+        <model_id>47d9ffb0c365c390c03512d4e40131be</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_47d9ffb0c365c390c03512d4e40131be</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>87d9ffb0c365c390c03512d4e40131fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=87d9ffb0c365c390c03512d4e40131fb"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Leave Approval process">47d9ffb0c365c390c03512d4e40131be</model>
+        <model_id>47d9ffb0c365c390c03512d4e40131be</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_47d9ffb0c365c390c03512d4e40131be</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:34</sys_created_on>
+        <sys_id>cfd9ffb0c365c390c03512d4e40131c1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=cfd9ffb0c365c390c03512d4e40131c1"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=47d9ffb0c365c390c03512d4e40131be"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=47d9ffb0c365c390c03512d4e40131be"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=47d9ffb0c365c390c03512d4e40131be^sys_idNOT IN9bd933f0c365c390c03512d4e4013140"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Leave Approval process">47d9ffb0c365c390c03512d4e40131be</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>9bd933f0c365c390c03512d4e4013140</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY2W7jNhT9FUFPLeABtHjN29TJoAEyCWp72ocgFSjp0hZKUx6JUuIZ5N97qcWWtXiJ7YzzYkMkRZ57eO65pB5/qozYwNQrdUJsBmpL9biAgBM2WS4Am4VstjiZy7454S4RfrBUr0QQQUulgT+fwHzBiMDBlLAQG/3AhUC90ltqTFgE42V46+JM+H4yTTanmnXj84ul93v9frdvMSAxWFr2j8uRKcyBCytchgLm+I7rhbja8u/s1Ts5UPm6GqiM84HOzGNuAFy9enxqqQsS4NpC4vpZ6hIYqLXBgnKfhutJ2A51yMAAzTF10zA0zei3dbtr2rrhmgQ0DceVKSyFKWqYXHMELwK4C+6KvgrJARD3gbPlasQM9ygldE5eQu8Hzt7X5DgKGJUDad/q0co4S5udme858LAQns/TlhRn2umzaM7vU/ySbaAkYiJnG1uiEOeDhYQsQWSI6HjmP4/yBb94PIku62S+Q9jqiQgReHYkIJRbQT2Gm2Kl3IR+FCToRzfDh9G19c/nyfDPm5E1uhlPRrfDyc21+prEZX2P5IwpwgyLlYbzupLIFw+Y3EAezW1E01JDJ/AW4rMjvDgX62trnQBDn7tewkolCZy8K9xMgjz6bVmgaY154BRWzHPh35u/qipPG9+m6GERe6LobpcQF0iDom1aUHSRkxrQooaeYtzbtJ217CPutqb9InlnLvdWdc99F9j1ejoVO6dT1LvHF5GQbD0TLkJL+BZxXavAoxyKmHbJPY3tdae2g4jjC9ZqP6oKT2hb8XfnhQj3EfNzDN+jlPRPaFY0pypZAYfTu2yFUcQVH/cRfxQnCgLpxbkB0ts52nMaAE7IwBEFTdBvYfHpqxeGHp8WgmjCkDBUgbBaHaWm5AGnUMIjsTydMvmrWxKXuC2ZwNsdIN/bJPt1nVIbqKH1ZO7rmmlTXetpHUJdU9Mco5D9VYiN2EVJRmdxgcM8IEwEzPbQZ5n4DLxWzKC9xBVvKjMnQQons5rhaaDpJ4JmSGglyzQP8syVWNPm603NbgvtxCcJ4sYE33D3tc49XZMy/xnt+njHtInz3zTwI+6WPUsuoXhcWY9Qfsvo/P187kn9ALbj2RxxSb653pRc1oQvz+aYJtXtAbRBQ6M00SPtzmBgO8SgtNftgaGXHHMNrhbxh3DKHZKM6zTd5Jq1corrVHiAXx4BsOKdBwM83jUzudZ6Ztr3MdzxeQbcQqiBxaT/VUxyyjwX8r7TekBl6Xid9afygbssKLk67Q+cjt7rOT28MaEL0DbYRG8bHTLodc1+p+QCFXjboIsatt7lHhUuwwRIg0N8S7su65PBOaUcghCycB1d7Tkej5MpSLpmocTKXVIS3/ED5d7nn27X45QxYOVM7tZnKvv7gJLbrrwrKtsXs8oxBJH8ge0bSOThtoGzi7vdlRQVb8Z6ptsdtPudATXrXYoO6lxqDbEZ/MWfWvbMqrgxP+uOL/tmRVybXI3njTcIuySe4kFky0npVKToJyfFOB8p5tGnszxDG6+0bwH7gapgcjQ5YSmUEMDyadHhr30FOxRcU/Gokn0XBVexl4qYATLM8FSO6ysSzLHWvqXyVJGt9P1LcaW3gEpBxGYlO7BdXq0r6eY97ubg9kinYzacygflu3kdzB1RXHzlOziT4rrE3Fr+Dpu3PGdtASwIeVMne5a2k0ZdX9+Oi7q2wu2K+vjate3LQg2KC61KT/8Dp9fEDJkgAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=47d9ffb0c365c390c03512d4e40131be^sys_idNOT IN47d933f0c365c390c03512d4e401313c,47d933f0c365c390c03512d4e401313e,cbd933f0c365c390c03512d4e401313d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Approval process">47d9ffb0c365c390c03512d4e40131be</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>47d933f0c365c390c03512d4e401313c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <ui_id>772ab281-43d2-4826-a948-9884d4dc44f9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YW2/aMBT+K8jPlDkEQuCtKqq0aRepdHspVWScE/DkXBYnXRniv+8kdi6DlsHEHrruBeRzcb5z8n2+5G5DhE8mZOQGfRiP+3RhUWpT6g45dW1Y2CNnZDNOSZdELASMTIHHqY/jBybzwrDZXKXAMvA9q8fzNIUo227R7wuVSLb+YsLQwldC+ugnk7v7LklYijNmkJLJZsd1LCTJFiAx9KbCtIsxWyfF2I95HiIuT1TG9yZzajydt1P0YFIBh3YJPGYQ+YA4AiYVdEnIIp9lcbomkyzN0YA1+58iua4jViLKdJ0he1TiBz7Y7hdxAWBh3PSgHnqmP9ocTFnGZjgzz/K0blcsOCjdEh8Clsvsqm3TAZ+STMSRTsnYQlbZsczD6KNuCKknaL2OXCEISIo6C+S6rGC2ir/fVCCvRVR2xJQoY85kPWJZlopFnhVwNgQklC0OWZKIaOklafwgymSEEvaWEge9QMbf8ZlKLKMe4wXuHnaV9a7RPi3NX1gqiiI+4DSYvO0StVZXkinVlII99L7lBRJdmCnBK7ugW1Dk8VQk2SU+5QEM5m3X0H3BD3KLN1TS0zVsf/Qsd+S6jutJYA/gUfOP/GBL3QEEnEG4r4D3RWDnQx3YmVWBpwnjCPCVMG4N+p1ijCzKoVf6flVFmdb5qB1GFNZhURhLowpNpydE4dIXJApT1otXxe8EAQPHHuLPKLCp1beoC47r8jFl3HWc4cBuOIQIsAYmPXzVCudupHGGNf8IGBW1Lw2Ozk2F41mAhu4KX0y03KH6rDIamvdPpPnzi7/lvCai5+J2p8vastfnv6OI4nGfI/Eth7cFj5z+whlT17/wA7q4GLj28IJxoBfgWEMY+g4fWvZfUBG1Dq3MvvsESQMBsn2aqhz7Ymp5ThPVEaj2RHVtYD0H10iqHD61g5T5OzvI+aTlUvqStPWaTlb8INmgtZF8jfM0OqAAbyVUyYxnldCKOE0RR4CsFPFOo9wVxC74P9GD/V8P/74eBsODVGsdzmtW8zjyRYFYtVShV2ZQl9H6890TV+4ehImM1wA9fRNJt9v7feX84SynqeuIkuuLey5B/a4FRlvNuc4ktfXVnAaN02hscK6r/AuT2Gu5t/CDXAvGDbf8HBuEbG9/uZoTDXtOJnMSxRHMSXdOiiivIFdpxggEVztK22arx3nKTLrVGja5PlurMlLxFfjIzNL6i8UrpWDs5/hsdkRHKvVNc+hMdUv2m1Rdmiqcuitib2ebmYBypje3or3DDc+2ww3+i+8cVySvvkTg9oVr3xkVef8TnuUuy0sWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=47d933f0c365c390c03512d4e401313c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Approval process">47d9ffb0c365c390c03512d4e40131be</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>d38ed214-b11e-4233-adea-9541c4294c6b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>47d933f0c365c390c03512d4e401313e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <ui_id>0811d1a9-d05f-420c-8a27-0f986a6de317</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPKEpIyyhvEwhpEm2lMvHSVdGNfQFPzsdsh8IQ/303iRMQdB2V+oLGC/L9cM45nEOed0wKNmQ3KPzgLujzMAjDnu/3BjdB3A/joCdCQAxYl6WQIE1q5JkWdF6DKsrCbjfSCBZFFHi80BpTu99TX0iTK9jO3RhV+EoqQX02fH7pshw03WhRs+HupHUpJAUxKhp9ajCdYrTbvDyLjBcJ4YpkU5y6zbHrdL6NqUNLJZzA7zLcWEwFEpAFKINdlkAqwGZ6y4ZWF1Qg0uIxVdt2YiVTWxNNYGPkb3ryjV/OLZCYcSdCe4ycQHV5MQYLM7qZ20K3emWSo6k1EbiAQtnRca0eeMytzNJ6xUKsmu1MFUn6UCvC2guOfo/CEAjMS54l8prWYrbKXp8akBOZVpI4iirjoNoTWKtlXNgSzo6hwkrjBPJcpsso19laVssEJfGWig7eQmWv9Ewjl6kHvMTtkargTag+rspz0LIkcU/X0PK+y8zWjBQYc6BCGka/ihJJTcxRiCoVKgmiygnlMtcyt1/pUWt0wPddZ/r49j2H8buDoY7uPBh/EwWDL4NBfxAphDVGvvsmp8Cy1oKgW0zOwzAtBzv37WBn1gx+LCMXMGgy8r1yxtuMXEzOatPj3c5D3XAhuf20kAyuKSSOxtWn5F/Z8Hvv/vseOamKgznKhbFgC/Oj8P2Q7PoTOb0bziPwl6mP+f8ClI3/JxKVMG/AbsyPCcGzGNU0TgLgmp25a7Zvik9LQdD3q88VZeG/eWG8/AFyv/gbJwkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=47d933f0c365c390c03512d4e401313e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Approval process">47d9ffb0c365c390c03512d4e40131be</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>771f0a30-c6ac-40dc-9cd2-edafbc0ff8f0</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>cbd933f0c365c390c03512d4e401313d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <ui_id>f67a8091-4b48-4b81-8bb3-6354aa18ff1e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWviQBT9KzLPQRJj3dS3oggLtoW69KVbwjVz1YHJx85MrK743/dOMomi3a6Fvsj6InM/JucczzEvOyY4G7I+cj+4DQZJGIRhz/d7UT+YD8J50OMhIAbMYxmkSJMKk1xxOq9Blraw240UgkEeB92kVAozs99TnwtdSNg+uzGqJCshOfXZ8OXVYwUoutGgYsPdSetSSBLmKGn0qcF0itFsC3vmeVKmhCsWTXHqNseu0/k+pg4tWTiB7zHcGMw4EpAFSI0eSyHjYHK1ZUOjSioQaf6YyW07sRKZqYmmsNHiNz2579u5BRKzxInQHmMnUF1ejMHAjG5OTKlavXKRoK414biAUprRca0eeCyMyLN6xcBcNtu5LNPsoVaEtRcc/R6lJhBYWJ4WeU1rMVvlb08NyInIKkkcRZknINsTGKPEvDQWzo6hxErjFIpCZMu4UPlaVMsEJe0uJR26C5m/0TO1WGZdSCzuLqkK3QnVx1X5GZSwJO7pGlree0xv9UiC1gcqpGH8q7RIamKOQlypUEkQV06wy4kShbmjR63RAd97zvTzm48cltweDHV058H4mziIvkXRIIolwhpj332TU2BZa0HQDabnYZjawc59O9iZNYOfy8gFDJqM/Kic8T4jF5Oz2vR4t/NQN1xIbr4sJNE1hcTRuPqU/Csbfu/Df98jJ1Vx0Ee50AZMqX+Wvh9ygkcEkZ9H4C9Tn/P/BSgb/08ESq7fgd2YH1OCZzCuaZwEwDU7z67Zvim+LAXBwK8+V5SF/+aF8foHQpFIuScJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cbd933f0c365c390c03512d4e401313d"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=47d9ffb0c365c390c03512d4e40131be"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=47d9ffb0c365c390c03512d4e40131be^sys_idNOT IN07d933f0c365c390c03512d4e4013134,07d933f0c365c390c03512d4e4013138,0bd933f0c365c390c03512d4e401313a,cbd933f0c365c390c03512d4e4013136"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">aad9ffb0c365c390c03512d4e4013146</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Approval process">47d9ffb0c365c390c03512d4e40131be</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>07d933f0c365c390c03512d4e4013134</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <ui_id>771f0a30-c6ac-40dc-9cd2-edafbc0ff8f0</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWdDLjuxb4CBAgbQBmiCXNhBWJGUTpUhVpOy4gv+9S0mWjcZFHTTH3swhd3dmtAO3RDe2aqx51NfGiJUii6/PHhHKYfi7JYKRBSkCKMI5DWkczeIoCKI0CfNZnIcRi4FDTDyioOT4kmrFhBVaZR3gkQ3Ixl3gTyZMJWH3dEToWkhW82FqBTXWWF6TRfvb1aUsJORc4tPlgcaHuw75Mz+7qxxubC3UajjfDV0eDqCumWMVBh7hL5YrxpFPAdJwj5SgGFhd70ak5sDulTwCa6FsL7iEFyN+4sBoOnUPC44S6eDGeMwGp3q4uAELSKWhtqlH47Sg3PTmMF5AI+3yFOsf3FdOal9iIZeHai2bUn3uHSFjg5MP0xgkwSun1FEfdBQPa739cmB5K1TnynApNQU5nsCid3ljHZ+WcMlLbJSVUFXoaFbVeiO6YuRS+iuJB7+QeotD3Rb6QB1xH40F/xbxmw5+glo4FZ+wDRb3NHMwgmbdxmI7tImTvUfMziwlGHMUie5mPxpHsZc8iMt6f1wJrUVlr3Hyhg869t4QgDlMi2kYTM+vXjI7s2Anu9+2V1cR5FEaTpKYRZMkjWYTmCfpZJ6mCUsYTZJi7qMq9AVkZixYvt9/a4IgZj2KC/cqQO/V9m0pvMCKVyk8b89bohf9JXruu1+YvCAI/kfvn6MnTNYHZtDWDX/H5D27+PQzR6+pMEjt0WEfD/9Q7mKHyyXoKbTV9Xcn6ojtfwHodZdL6wYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a6d9ffb0c365c390c03512d4e401314e</block>
+        <comment/>
+        <connected_to>771f0a30-c6ac-40dc-9cd2-edafbc0ff8f0</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Approval process">47d9ffb0c365c390c03512d4e40131be</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>07d933f0c365c390c03512d4e4013138</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <ui_id>d38ed214-b11e-4233-adea-9541c4294c6b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWZBkxZF9CxwEKJAmaBLk0qbCiqRstpSokpQdV/C/Z6mHbbQu6iI59NCbOLtczgy5q4ao2la1NQ/qwhixKMns05NHROkw/G6IYGRG8gDycEpDOo4m4ygIoiQOs8k4CyM2Bg4R8UgJBcdMqkomrFBl2gIeWYGsXeCOf+XUcoYQE6aSsHn8NUKXQjLNexYVaKxhuSaz5qfQqawkZFxi6nyg9e66RX7P124qhxurRbno19d9lfsBVJo5VmHgEf5secmQ/SwHabhHCigZWKU3O0RzYLel3ANLUVosR1zysxE/8MDo7Mwl5hwlUt4Fd8u0d6yD80uwgFRqamvdp9KlEpSbzhzGc6ilnR9iXcJt5aR2WyxkctitZF2UN50jZFdguCBEaoMkeOWUOuq9jvx+qdZ3A8srUbau9EGpKMjdCix6l9XW8WkIl7zAQmkBVYWOppVWK9FuRi6Fv5C48HOp1nioe5U+UEfcR2PBv0L8soUfQQun4gOWwc0dzQyMoGn7grEc2sTJ1iNmY+YSjNmLRHfT77Wj2EnuxaWdP24L1aKyF3jyivc6tt5pDREeeWAHvdA05+cRZFESjuIxi0ZxEk1GMI2T0TRJYhYzGsf51EdV6AvI1FiwfLv9XAfBGHuga5cvNx9fVYcC3pmUxzryn+P3pnMhPDYXjl/Y3wyD6A/DwL3EE2dBEAT/h8Grh4EwadfCvbb28DecBU+uobszd15TYZDag8PeD/9QF9jg4xL0EFor/c2J2mPbF5fkhMONBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e6d9ffb0c365c390c03512d4e4013151</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Approval process">47d9ffb0c365c390c03512d4e40131be</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>d38ed214-b11e-4233-adea-9541c4294c6b</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>0bd933f0c365c390c03512d4e401313a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <ui_id>60eb9df4-9d3f-432f-9790-5ef9bb6d08f4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">62d9ffb0c365c390c03512d4e401314b</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Approval process">47d9ffb0c365c390c03512d4e40131be</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>771f0a30-c6ac-40dc-9cd2-edafbc0ff8f0</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>cbd933f0c365c390c03512d4e4013136</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <ui_id>3bcca85e-0335-40f3-a289-ea2ece2d9504</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=47d9ffb0c365c390c03512d4e40131be"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=47d9ffb0c365c390c03512d4e40131be"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_47d9ffb0c365c390c03512d4e40131be</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>4fd933f0c365c390c03512d4e4013102</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Leave Management System" source="x_1878868_leave_0">f0cae22cc3690390c03512d4e401319a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_47d9ffb0c365c390c03512d4e40131be</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:35</sys_created_on>
+        <sys_id>4fd9ffb0c365c390c03512d4e40131f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Leave Management System" source="x_1878868_leave_0">f0cae22cc3690390c03512d4e401319a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:35</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_47d9ffb0c365c390c03512d4e40131be"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_47d9ffb0c365c390c03512d4e40131be"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>032ee378c3e1c390c03512d4e40131fe</sys_id>
+        <latest_snapshot>47d9ffb0c365c390c03512d4e40131be</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch2-04-17-2026_04-29-2026_2044.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=032ee378c3e1c390c03512d4e40131fe^sys_idNOT IN6bd933f0c365c390c03512d4e4013162"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"6bd933f0c365c390c03512d4e4013162","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>032ee378c3e1c390c03512d4e40131fe</plan_id>
+        <snapshot>0b819c85c329c390c03512d4e401314a</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 04:53:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6bd933f0c365c390c03512d4e4013162</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 04:53:37</sys_updated_on>
+        <trigger display_value="">e3d933f0c365c390c03512d4e401315e</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=032ee378c3e1c390c03512d4e40131fe"/>
+</record_update>

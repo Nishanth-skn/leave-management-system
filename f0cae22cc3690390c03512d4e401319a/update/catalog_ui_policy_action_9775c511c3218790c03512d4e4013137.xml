@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Apply leave">aa9fe6e4c3a90390c03512d4e401316f</catalog_item>
+        <catalog_variable>IO:85b7fa28c3e90390c03512d4e4013164</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 05:03:30</sys_created_on>
+        <sys_id>9775c511c3218790c03512d4e4013137</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>reason</sys_name>
+        <sys_package display_value="Leave Management System" source="x_1878868_leave_0">f0cae22cc3690390c03512d4e401319a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_9775c511c3218790c03512d4e4013137</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 05:03:30</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Hide Reason for casual leave ">50e441ddc3ed4790c03512d4e401315f</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>reason</variable>
+        <variable_set/>
+        <visible>false</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=9775c511c3218790c03512d4e4013137"/>
+</record_update>

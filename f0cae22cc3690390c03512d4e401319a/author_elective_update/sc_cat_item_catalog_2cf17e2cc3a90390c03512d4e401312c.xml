@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="DELETE">
+        <sc_cat_item display_value="Apply leave">aa9fe6e4c3a90390c03512d4e401316f</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 05:00:54</sys_created_on>
+        <sys_id>2cf17e2cc3a90390c03512d4e401312c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Apply leave</sys_name>
+        <sys_package display_value="Leave Management System" source="x_1878868_leave_0">f0cae22cc3690390c03512d4e401319a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_2cf17e2cc3a90390c03512d4e401312c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 05:00:54</sys_updated_on>
+    </sc_cat_item_catalog>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</application>
+        <file_path/>
+        <instance_id>cea817d0db7efd1038f11729139619c1</instance_id>
+        <instance_name>dev224502</instance_name>
+        <name>sc_cat_item_catalog_2cf17e2cc3a90390c03512d4e401312c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog"><sc_cat_item_catalog action="INSERT_OR_UPDATE"><sc_cat_item display_value="Apply leave">aa9fe6e4c3a90390c03512d4e401316f</sc_cat_item><sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog><sys_class_name>sc_cat_item_catalog</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-15 05:00:54</sys_created_on><sys_id>2cf17e2cc3a90390c03512d4e401312c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Service Catalog.Apply leave</sys_name><sys_package display_value="Leave Management System" source="x_1878868_leave_0">f0cae22cc3690390c03512d4e401319a</sys_package><sys_policy/><sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope><sys_update_name>sc_cat_item_catalog_2cf17e2cc3a90390c03512d4e401312c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-15 05:00:54</sys_updated_on></sc_cat_item_catalog></record_update>]]></payload>
+        <payload_hash>-506103394</payload_hash>
+        <record_name>Service Catalog.Apply leave</record_name>
+        <reverted_from/>
+        <source>b8cae22cc3690390c03512d4e40131ed</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 05:00:54</sys_created_on>
+        <sys_id>24f17e2cc3a90390c03512d4e4013132</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ec9a771d60000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 05:00:54</sys_updated_on>
+        <type>Catalog Items Catalog</type>
+        <update_guid>ecf17e2c7fa903908aa0fa9ceecb6830</update_guid>
+        <update_guid_history>ecf17e2c7fa903908aa0fa9ceecb6830:-506103394</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Service Catalog.Apply leave">ae52fa6cc3a90390c03512d4e4013165</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 05:02:41</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_catalog">sc_cat_item_catalog</sys_db_object>
+        <sys_id>3bef48c011a84cb0a7d56bf441999040</sys_id>
+        <sys_metadata>2cf17e2cc3a90390c03512d4e401312c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Apply leave</sys_name>
+        <sys_package display_value="Leave Management System" source="x_1878868_leave_0">f0cae22cc3690390c03512d4e401319a</sys_package>
+        <sys_parent display_value="Apply leave">aa9fe6e4c3a90390c03512d4e401316f</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Leave Management System">f0cae22cc3690390c03512d4e401319a</sys_scope>
+        <sys_scope_delete display_value="">0ba84a51930a4b2ab4d05648a9f92584</sys_scope_delete>
+        <sys_update_name>sc_cat_item_catalog_2cf17e2cc3a90390c03512d4e401312c</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_catalog_2cf17e2cc3a90390c03512d4e401312c">24f17e2cc3a90390c03512d4e4013132</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 05:02:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
